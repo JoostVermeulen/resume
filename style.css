@@ -241,7 +241,11 @@ li + li {
         color: #16384b;
     }
 
-    .job {
+    .job, .sidebar section {
         break-inside: avoid;
+    }
+
+    h2, h3 {
+        break-after: avoid;
     }
 }
