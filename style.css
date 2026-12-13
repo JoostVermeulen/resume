@@ -206,7 +206,7 @@ li + li {
     }
 
     .primary, .sidebar {
-        padding: 1.25rem 1.5rem;
+        padding: 1.25rem 1.5rem 0;
     }
 
     .hero {
