@@ -206,7 +206,7 @@ li + li {
     }
 
     .primary, .sidebar {
-        padding: 1.25rem 1.5rem;
+        padding: 1.25rem 1.5rem 0;
     }
 
     .hero {
@@ -241,7 +241,11 @@ li + li {
         color: #16384b;
     }
 
-    .job {
+    .job, .sidebar section {
         break-inside: avoid;
+    }
+
+    h2, h3 {
+        break-after: avoid;
     }
 }
